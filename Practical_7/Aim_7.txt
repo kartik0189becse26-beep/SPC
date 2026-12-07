@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 7
+==============================================================================
+
+AIM
+---
+Implement a program that performs arithmetic, relational, logical, assignment, increment/decrement and bitwise operations on integer variables, and displays the result of each operation clearly on the screen with suitable labels for easy understanding.
+
+DESCRIPTION
+-----------
+This practical covers all the main operator groups of C. Two integer variables
+are used to perform arithmetic, relational, logical, assignment,
+increment/decrement and bitwise operations, and every result is printed with a
+clear label.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (a, b, c)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Arithmetic operators: + - * / %
+  - Relational operators: > and == (result is 1 for true, 0 for false)
+  - Logical operators: && (AND) and || (OR)
+  - Assignment operators: = and compound assignment +=
+  - Increment and decrement operators: pre-increment ++a and pre-decrement --a
+  - Bitwise operators: & (AND), | (OR), ^ (XOR)
+  - Integer division gives an integer result (10 / 5 = 2)
+  - Single-line comments used to separate each group of operators
+
+FUNCTIONS USED
+--------------
+  main(), printf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Declare a = 10, b = 5 and c
+  2. Print the result of each arithmetic operator
+  3. Print the result of the relational and logical expressions
+  4. Assign c = a, apply c += b and print c
+  5. Apply ++a and --a and print the values
+  6. Print a & b, a | b and a ^ b
+
+SOURCE FILE
+-----------
+  Practical_7.c

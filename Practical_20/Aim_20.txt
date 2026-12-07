@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 20
+==============================================================================
+
+AIM
+---
+Write user-defined functions to calculate the factorial of a number, to check whether a number is prime, and to swap two numbers using pointers (call by reference), and call them all from main().
+
+DESCRIPTION
+-----------
+This practical shows three user-defined functions called from main(): one to
+find the factorial of a number, one to check whether a number is prime, and
+one to swap two numbers using pointers (call by reference).
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (n, a, b, f)
+  - int * (pointer parameters in swap)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Functions with return values: factorial() returns n! and prime() returns 1
+    or 0
+  - Function with no return value: void swap(int *a, int *b)
+  - Call by value (factorial, prime) versus call by reference (swap)
+  - Pointers: address-of operator & in the call swap(&a, &b) and dereference
+    operator * inside the function
+  - Temporary variable used to exchange two values
+  - Loop variables declared inside for loops: for (int i = 1; ...)
+  - Functions are defined before main(), so no prototype is needed
+
+FUNCTIONS USED
+--------------
+  main(), factorial(), prime(), swap(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read a number n, print factorial(n)
+  2. Check prime(n) and print whether n is Prime or Not Prime
+  3. Read two numbers a and b
+  4. Call swap(&a, &b) so the values are exchanged in main()
+  5. Print the values after swapping
+
+SOURCE FILE
+-----------
+  Practical_20.c

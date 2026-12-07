@@ -1,0 +1,45 @@
+==============================================================================
+PRACTICAL 14
+==============================================================================
+
+AIM
+---
+Implement a program to generate the Fibonacci series up to the number of terms entered by the user, using a for loop and three variables to hold the previous, current and next terms.
+
+DESCRIPTION
+-----------
+This practical generates the Fibonacci series (0, 1, 1, 2, 3, 5, 8 ...) for
+the number of terms entered by the user, using a for loop and three variables
+to hold the previous, current and next terms.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (n, a, b, c)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - for loop with a counter declared in the loop header: for (int i = 1; i <=
+    n; i++)
+  - Three-variable technique: a = previous term (starts at 0), b = current
+    term (starts at 1), c = next term
+  - Update logic: c = a + b; a = b; b = c;
+  - Run-time input of the number of terms
+  - Series printed on one line using printf("%d ", a)
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the number of terms n
+  2. Initialise a = 0 and b = 1
+  3. Repeat n times: print a, calculate c = a + b, shift a = b and b = c
+
+SOURCE FILE
+-----------
+  Practical_14.c

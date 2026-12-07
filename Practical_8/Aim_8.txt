@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 8
+==============================================================================
+
+AIM
+---
+Write a program using the nested ternary operator to find the maximum of three numbers. Also perform explicit type casting between int, float and char types and display the converted values.
+
+DESCRIPTION
+-----------
+This practical combines two ideas: finding the largest of three numbers using
+the nested ternary (conditional) operator, and converting values between data
+types using explicit type casting.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int
+  - float
+  - char
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Ternary operator ?: written in nested form: (a > b) ? ((a > c) ? a : c) :
+    ((b > c) ? b : c)
+  - Relational operator > used inside the conditions
+  - Explicit type casting with (float), (char) and (int)
+  - int to float: 10 becomes 10.00
+  - int to char: ASCII value 65 becomes the character 'A'
+  - float to int: 12.5 becomes 12 (the decimal part is truncated, not rounded)
+  - Format specifiers %d, %.2f, %c
+
+FUNCTIONS USED
+--------------
+  main(), printf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Initialise a = 10, b = 25, c = 15
+  2. Find the maximum with the nested ternary operator and print it
+  3. Cast int 10 to float, int 65 to char and float 12.5 to int
+  4. Print all the converted values
+
+SOURCE FILE
+-----------
+  Practical_8.c

@@ -1,0 +1,45 @@
+==============================================================================
+PRACTICAL 25
+==============================================================================
+
+AIM
+---
+Use the array concept to find the transpose of a matrix. Read a matrix of any size up to ten by ten from the user, and display it after interchanging its rows and columns.
+
+DESCRIPTION
+-----------
+This practical finds the transpose of a matrix with a two-dimensional array. A
+matrix of any size up to 10 x 10 is read and then displayed after its rows and
+columns are interchanged.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int 2D array a[10][10]
+  - int (r, c, i, j)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Two-dimensional array with run-time number of rows and columns
+  - Nested for loops for input
+  - Transpose logic: the output loops are swapped - the outer loop runs over
+    columns j and the inner loop over rows i, printing a[i][j]
+  - A matrix of order r x c becomes c x r after transposing
+  - Tab character \t for aligned output
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the number of rows r and columns c
+  2. Read all elements row by row
+  3. Print the transpose by going column by column
+
+SOURCE FILE
+-----------
+  Practical_25.c

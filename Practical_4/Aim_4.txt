@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 4
+==============================================================================
+
+AIM
+---
+Write a C program that takes the user's name, age and marks in three subjects as input using scanf(), and then prints all the details along with the total marks in a neat, formatted way.
+
+DESCRIPTION
+-----------
+This practical teaches how to read data from the keyboard and print it in a
+neat format. The program accepts a student's name, age and marks in three
+subjects, then displays all the details along with the total marks.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - char array (char name[50]) for a string
+  - int (age)
+  - float (m1, m2, m3 marks)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Input using scanf() with format specifiers %d, %f and the scan set
+    %49[^\n] (reads a full name including spaces and prevents overflow)
+  - Address-of operator & used with scanf() (not needed for the array name)
+  - Formatted output using %s, %d and %.2f with aligned labels
+  - Arithmetic operator + to compute the total of three subjects
+  - Leading space in " %49[^\n]" skips any leftover newline in the input
+    buffer
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Declare variables for name, age and three marks
+  2. Prompt and read the name, then the age, then the three marks
+  3. Calculate total = m1 + m2 + m3
+  4. Print the heading and each detail on its own aligned line
+  5. Print the total marks
+
+SOURCE FILE
+-----------
+  Practical_4.c

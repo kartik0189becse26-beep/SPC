@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 24
+==============================================================================
+
+AIM
+---
+Create a program to multiply two matrices using two-dimensional arrays. Check that the number of columns of the first matrix equals the number of rows of the second, then compute and display the product matrix.
+
+DESCRIPTION
+-----------
+This practical multiplies two matrices using two-dimensional arrays. Before
+multiplying, it checks the rule that the number of columns of the first matrix
+must be equal to the number of rows of the second matrix.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int 2D arrays a[10][10], b[10][10], c[10][10]
+  - int (r1, c1, r2, c2, i, j, k)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Two-dimensional arrays with a maximum size of 10 x 10
+  - Condition check if (c1 != r2) and early exit with return 1 when
+    multiplication is not possible
+  - Three nested for loops: i for rows of A, j for columns of B, k for the
+    common dimension
+  - Matrix multiplication formula: C[i][j] = sum of A[i][k] x B[k][j]
+  - Initialising each result element to 0 before accumulating with +=
+  - Result matrix has size r1 x c2
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the order of both matrices
+  2. If columns of A are not equal to rows of B, print an error and stop
+  3. Read both matrices
+  4. Compute each product element using the triple loop
+  5. Print the product matrix
+
+SOURCE FILE
+-----------
+  Practical_24.c

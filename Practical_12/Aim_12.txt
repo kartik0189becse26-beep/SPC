@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 12
+==============================================================================
+
+AIM
+---
+Create a program that uses a for loop to check whether a number entered by the user is an Armstrong number or not, by adding the cubes of its digits and comparing the sum with the original number.
+
+DESCRIPTION
+-----------
+This practical uses a for loop to test whether a number is an Armstrong
+number. The cube of each digit is added up and compared with the original
+number (for example 153 = 1^3 + 5^3 + 3^3).
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (n, temp, digit, sum)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - for loop with an empty initialisation part: for (; temp > 0; temp = temp /
+    10)
+  - Digit extraction: modulus operator % 10 gives the last digit, division /
+    10 removes it
+  - A copy of the number (temp) is used so the original n is kept for the
+    final comparison
+  - Cube of a digit calculated by multiplication: digit * digit * digit
+  - if - else statement to print whether the number is Armstrong or not
+  - Note: this version checks the cube (3-digit) definition of an Armstrong
+    number
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read n and store a copy in temp
+  2. Repeat while temp > 0: take the last digit, add its cube to sum, remove
+     the last digit
+  3. Compare sum with n
+  4. Print 'is an Armstrong number' or 'is not an Armstrong number'
+
+SOURCE FILE
+-----------
+  Practical_12.c

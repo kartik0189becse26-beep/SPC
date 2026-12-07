@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 10
+==============================================================================
+
+AIM
+---
+Create a program that calculates a student's grade from the marks entered, using an if-else and else-if ladder with validation of the marks, and then use a switch-case statement to display the remark for that grade.
+
+DESCRIPTION
+-----------
+This practical shows decision making in C. A student's marks are validated and
+converted into a grade with an if-else / else-if ladder, and then a switch-
+case statement prints the remark that matches the grade.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (marks)
+  - char (grade)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Input validation: marks below 0 or above 100 give 'Invalid marks' and the
+    program ends with return 1
+  - if - else if - else ladder with relational operators >= and logical
+    operator ||
+  - Grade rules: 90+ = A, 75+ = B, 60+ = C, 50+ = D, below 50 = F
+  - switch-case statement on a char value with case labels 'A' to 'D'
+  - break statement to stop fall-through after each case
+  - default case used for grade F (Fail)
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read marks from the user
+  2. If marks are outside 0-100, print an error and stop
+  3. Otherwise use the else-if ladder to set the grade
+  4. Print the grade
+  5. Use switch on the grade to print Excellent, Very Good, Good, Pass or Fail
+
+SOURCE FILE
+-----------
+  Practical_10.c

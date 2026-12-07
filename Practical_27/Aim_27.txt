@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 27
+==============================================================================
+
+AIM
+---
+Create a program to add two distances given in feet and inches using the concept of structures. Pass the structures to a function and convert any inches of twelve or more into feet in the result.
+
+DESCRIPTION
+-----------
+This practical adds two distances given in feet and inches using structures.
+The structures are passed to a function, and if the inches in the result are
+12 or more they are converted into feet.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - struct Distance (members: int feet, float inch)
+  - int / float members and results
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Structure definition with two members of different types
+  - Passing structures to a function by value: struct Distance add(struct
+    Distance a, struct Distance b)
+  - Returning a structure from a function
+  - Dot operator for member access (d1.feet, r.inch)
+  - while loop to carry over inches: while (inch >= 12) { inch -= 12; feet++;
+    }
+  - Reading structure members with scanf() using &d1.feet and &d1.inch
+
+FUNCTIONS USED
+--------------
+  main(), add(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read feet and inches of the first and second distance
+  2. Call add(d1, d2)
+  3. In add(): add the feet, add the inches, and while inches >= 12 subtract
+     12 and increase feet by 1
+  4. Print the result in feet and inches
+
+SOURCE FILE
+-----------
+  Practical_27.c

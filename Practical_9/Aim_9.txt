@@ -1,0 +1,53 @@
+==============================================================================
+PRACTICAL 9
+==============================================================================
+
+AIM
+---
+Write a program to evaluate V = u + at, S = ut + ½at², T = 2a + √b + 9c and H = √(b² + p²), taking values from the user and using sqrt() from math.h.
+
+DESCRIPTION
+-----------
+This practical applies the use of mathematical formulas in C. The program
+reads values from the user and evaluates four expressions, using the sqrt()
+function from the math library for the square-root terms.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+  - math.h (for sqrt())
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - float (u, a, t, b, c, p, V, S, T, H)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Input with scanf() and the %f format specifier
+  - Converting mathematical formulas into C expressions using operators * +
+    and brackets
+  - Library function sqrt() from math.h
+  - Formulas: V = u + at, S = ut + 1/2 at^2, T = 2a + sqrt(b) + 9c, H =
+    sqrt(b^2 + p^2)
+  - Fraction 1/2 is written as 0.5 (writing 1/2 would give 0 because of
+    integer division)
+  - Output rounded to two decimals using %.2f
+  - Note: on some compilers the program must be linked with the maths library:
+    gcc Practical_9.c -lm
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf(), sqrt()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read u, a, t and then b, c, p from the user
+  2. Calculate V = u + a*t
+  3. Calculate S = u*t + 0.5*a*t*t
+  4. Calculate T = 2*a + sqrt(b) + 9*c
+  5. Calculate H = sqrt(b*b + p*p)
+  6. Print V, S, T and H
+
+SOURCE FILE
+-----------
+  Practical_9.c

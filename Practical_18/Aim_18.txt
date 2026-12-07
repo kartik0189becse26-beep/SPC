@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 18
+==============================================================================
+
+AIM
+---
+Write programs to print the first 10 Fibonacci numbers, to find the sum of even numbers up to N entered by the user, and to demonstrate the continue, break and goto statements inside loops.
+
+DESCRIPTION
+-----------
+This practical is a collection of loop exercises: printing the first 10
+Fibonacci numbers, finding the sum of even numbers up to N, and demonstrating
+the jump statements continue, break and goto inside loops.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (a, b, c, n, sum, i)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - (a) for loop with three-variable Fibonacci logic (c = a + b; a = b; b = c)
+  - (b) for loop with step i += 2 starting at 2, so only even numbers are
+    added to sum
+  - (c) continue statement: skips the rest of the current iteration (number 2
+    is skipped)
+  - break statement: terminates the loop immediately (loop stops when i is 4)
+  - goto statement with a label (start:) to jump back and repeat code,
+    printing 1 2 3
+  - Compound assignment operator +=, run-time input with scanf()
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Print the first 10 Fibonacci numbers
+  2. Read N and add 2, 4, 6 ... up to N, then print the sum
+  3. Loop 1 to 5 with continue when i == 2 and print the rest
+  4. Loop 1 to 5 with break when i == 4 and print the numbers before it
+  5. Use a label and goto to print 1 2 3
+
+SOURCE FILE
+-----------
+  Practical_18.c

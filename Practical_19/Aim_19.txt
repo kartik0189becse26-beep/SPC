@@ -1,0 +1,47 @@
+==============================================================================
+PRACTICAL 19
+==============================================================================
+
+AIM
+---
+Write a program that displays all the prime numbers between a lower and an upper limit entered by the user, using a separate user-defined function isPrime() that returns whether a number is prime.
+
+DESCRIPTION
+-----------
+This practical introduces user-defined functions. The program displays all
+prime numbers between a lower and an upper limit entered by the user, with a
+separate function isPrime() that returns whether a given number is prime.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (low, high, i, n, return value of isPrime)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Function prototype (declaration): int isPrime(int n); placed before main()
+  - Function definition placed after main() with a return value
+  - Function call inside an if condition: if (isPrime(i))
+  - Return 0 for 'not prime' and 1 for 'prime' (acts like false/true)
+  - Numbers less than 2 are not prime
+  - Efficient test: loop i = 2 while i <= n / i (same as checking up to the
+    square root of n)
+  - for loop in main() to go through the range low to high
+
+FUNCTIONS USED
+--------------
+  main(), isPrime(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the lower and upper limits
+  2. For each number from low to high call isPrime()
+  3. In isPrime(): return 0 if n < 2 or if any i divides n, otherwise return 1
+  4. Print every number for which isPrime() returns 1
+
+SOURCE FILE
+-----------
+  Practical_19.c

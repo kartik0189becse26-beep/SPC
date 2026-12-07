@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 3
+==============================================================================
+
+AIM
+---
+Write a C program using macros and preprocessor directives. Use #define to create constants and a macro with arguments, include stdio.h, and demonstrate how single-line and multi-line comments are ignored by the compiler and do not affect the output.
+
+DESCRIPTION
+-----------
+This practical shows how the C preprocessor works. Symbolic constants and a
+macro with an argument are defined with #define and then used to compute the
+area and circumference of a circle. It also proves that comments never affect
+the output.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - float (radius and calculated results)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Preprocessor directive #define for a symbolic constant: PI 3.14159
+  - Function-like macro with an argument: SQUARE(x) ((x) * (x)) - text
+    substitution done before compilation
+  - Use of extra brackets in the macro so the expression is evaluated safely
+  - Single-line and multi-line comments, including a commented-out printf()
+    that is ignored
+  - Arithmetic operators (*), formatted output with %.2f
+  - Formulas: Area = PI x r x r, Circumference = 2 x PI x r
+
+FUNCTIONS USED
+--------------
+  main(), printf(), SQUARE() macro
+
+ALGORITHM / STEPS
+-----------------
+  1. Define PI and the SQUARE(x) macro above main()
+  2. Declare float r = 5.0
+  3. Print the radius
+  4. Calculate and print the area using PI * SQUARE(r)
+  5. Calculate and print the circumference using 2 * PI * r
+  6. Note that the commented-out printf() does not appear in the output
+
+SOURCE FILE
+-----------
+  Practical_3.c

@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 26
+==============================================================================
+
+AIM
+---
+Implement a structure for student details containing roll number, name and marks. Store the details of multiple students using an array of structures and display the information of all the students in a table.
+
+DESCRIPTION
+-----------
+This practical introduces structures. A structure Student holds the roll
+number, name and marks, and an array of structures stores the details of many
+students, which are then displayed in a table.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - struct Student (members: int roll, char name[50], float marks)
+  - array of structures s[50]
+  - int (n, i)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Structure definition using the struct keyword (a user-defined data type
+    that groups different types)
+  - Array of structures: struct Student s[50]
+  - Accessing members with the dot operator: s[i].roll, s[i].marks
+  - Reading a string into a structure member with %49s (the name must be one
+    word)
+  - for loops to read and print records
+  - Tabular output using \t and %.2f
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Define struct Student
+  2. Read the number of students n
+  3. Read roll, name and marks of each student into s[i]
+  4. Print the heading Roll / Name / Marks
+  5. Print each student's record in one row
+
+SOURCE FILE
+-----------
+  Practical_26.c

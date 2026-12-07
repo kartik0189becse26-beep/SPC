@@ -1,0 +1,53 @@
+==============================================================================
+PRACTICAL 21
+==============================================================================
+
+AIM
+---
+Experiment with the auto, static, register and extern storage classes in C. Show how their scope, lifetime and default behaviour differ by calling a function repeatedly and printing a global variable declared with extern.
+
+DESCRIPTION
+-----------
+This practical explains the four storage classes of C - auto, static, register
+and extern - and how they differ in scope, lifetime and default behaviour. A
+function is called three times so the difference between a normal local
+variable and a static variable becomes visible.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (all variables)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - auto storage class: ordinary local variable, created on every call and
+    reset to 0 each time
+  - static storage class: keeps its value between function calls and is
+    initialised only once
+  - register storage class: requests that the variable be kept in a CPU
+    register for fast access (used as the loop counter i)
+  - extern storage class: refers to a global variable (total = 100) defined
+    outside the function
+  - Global variable declared above all functions
+  - Functions with void return type and void parameter list
+  - Expected result: auto always prints 1, static prints 1, 2, 3
+
+FUNCTIONS USED
+--------------
+  main(), counter(), showTotal(), printf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Declare the global variable total = 100
+  2. counter() increments an auto variable and a static variable and prints
+     both
+  3. main() calls counter() three times in a for loop using a register
+     variable
+  4. showTotal() uses extern int total and prints it
+
+SOURCE FILE
+-----------
+  Practical_21.c

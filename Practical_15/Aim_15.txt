@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 15
+==============================================================================
+
+AIM
+---
+Write programs using the switch-case statement to check whether an input alphabet is a vowel or a consonant, and to check whether an input number is positive, negative or zero.
+
+DESCRIPTION
+-----------
+This practical uses the switch-case statement in two ways: to decide whether
+an entered alphabet is a vowel or a consonant, and to decide whether an
+entered number is positive, negative or zero.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - char (ch)
+  - int (n)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - switch-case with grouped case labels: case 'a': case 'e': ... share one
+    block of code (intentional fall-through)
+  - Both lower-case and upper-case vowels are handled
+  - default case treats every other letter as a consonant
+  - Switch on an expression: switch(n > 0 ? 1 : (n < 0 ? -1 : 0)) - the
+    ternary operator converts the number into 1, -1 or 0 because switch cannot
+    compare ranges
+  - break statements to prevent fall-through
+  - scanf(" %c") with a leading space to skip the newline left in the buffer
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read a character and switch on it to print Vowel or Consonant
+  2. Read an integer
+  3. Convert it to 1, -1 or 0 with the ternary operator
+  4. Switch on the result to print Positive Number, Negative Number or Zero
+
+SOURCE FILE
+-----------
+  Practical_15.c

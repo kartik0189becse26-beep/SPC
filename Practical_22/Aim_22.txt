@@ -1,0 +1,53 @@
+==============================================================================
+PRACTICAL 22
+==============================================================================
+
+AIM
+---
+Create a program that stores the marks of students in an array and calculates the total, average, highest and lowest marks. Also implement two-dimensional arrays to add two matrices and display the resulting sum matrix.
+
+DESCRIPTION
+-----------
+This practical works with arrays. A one-dimensional array stores the marks of
+students, and the program calculates the total, average, highest and lowest
+marks. A two-dimensional array is then used to add two matrices and show the
+sum matrix.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int array m[100] (marks)
+  - int (n, total, high, low)
+  - int 2D arrays a[2][2], b[2][2]
+  - float (average through type casting)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - One-dimensional array with a run-time size n (maximum 100)
+  - Reading array elements with a for loop and scanf("%d", &m[i])
+  - Finding the largest and smallest values by comparing with if statements
+  - Average calculated with an explicit cast: (float)total / n
+  - Two-dimensional arrays accessed with two indexes a[i][j]
+  - Nested for loops for reading and printing matrices
+  - Matrix addition rule: C[i][j] = A[i][j] + B[i][j]
+  - Tab character \t used to space the matrix output
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the number of students and their marks, adding them to total
+  2. Set high and low to the first element and update them while scanning the
+     array
+  3. Print total, average, highest and lowest
+  4. Read two 2 x 2 matrices
+  5. Print the sum matrix element by element
+
+SOURCE FILE
+-----------
+  Practical_22.c

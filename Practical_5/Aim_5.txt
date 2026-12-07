@@ -1,0 +1,53 @@
+==============================================================================
+PRACTICAL 5
+==============================================================================
+
+AIM
+---
+Declare variables of different data types (int, float, char) and constants using const and #define. Assign values and print them, and experiment with naming conventions and with global, local and block scope of variables.
+
+DESCRIPTION
+-----------
+This practical explains how to declare variables of different data types, how
+to create constants in two ways, and how the scope (visibility) of a variable
+changes depending on where it is declared.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int
+  - float
+  - char
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Constants using the const keyword (const float PI) and the #define macro
+    (MAX_MARKS)
+  - Global variable (college_code) declared outside main() and visible to the
+    whole file
+  - Local variable (student_age, percentage, grade) declared inside main()
+  - Block scope: a variable with the same name declared inside a { } block
+    hides the outer one only within that block
+  - Naming conventions: meaningful names, lowercase with underscores
+    (student_age), uppercase for constants (MAX_MARKS)
+  - Format specifiers %d, %f, %c
+
+FUNCTIONS USED
+--------------
+  main(), printf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Define MAX_MARKS and a global variable college_code
+  2. Declare local variables and the const variable inside main()
+  3. Print all values
+  4. Open an inner block, declare another student_age = 25 and print it
+  5. After the block ends, print student_age again to show the original value
+     (18) is unchanged
+
+SOURCE FILE
+-----------
+  Practical_5.c

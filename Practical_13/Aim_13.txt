@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 13
+==============================================================================
+
+AIM
+---
+Create a program that uses a do-while loop to count the number of digits in a number entered by the user and also to print the number with its digits in reverse order.
+
+DESCRIPTION
+-----------
+This practical uses the do-while loop, an exit-controlled loop that runs at
+least once. The program counts the digits of a number and also builds and
+prints the number in reverse order.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (n, count)
+  - long long (rev, so that a long reversed number does not overflow)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - do-while loop: the body executes first and the condition (n != 0) is
+    checked afterwards
+  - Reverse logic: rev = rev * 10 + n % 10
+  - Removing the last digit with n /= 10 (compound assignment)
+  - Counter variable count++ increments once for every digit
+  - Works for the number 0 as well because of the do-while form (it counts 1
+    digit)
+  - Format specifiers %d and %lld
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read a positive number n
+  2. Do: append the last digit of n to rev, remove that digit from n, add 1 to
+     count
+  3. Repeat while n is not zero
+  4. Print the number of digits and the reversed number
+
+SOURCE FILE
+-----------
+  Practical_13.c

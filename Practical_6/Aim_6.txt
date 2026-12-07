@@ -1,0 +1,55 @@
+==============================================================================
+PRACTICAL 6
+==============================================================================
+
+AIM
+---
+Write a program to demonstrate the different data types and type modifiers in C. Print the size of each type using the sizeof() operator and perform sample arithmetic operations on unsigned and floating-point values.
+
+DESCRIPTION
+-----------
+This practical demonstrates the basic data types of C along with their type
+modifiers (short, long, unsigned). The program prints how many bytes each type
+occupies on the machine and performs sample arithmetic on unsigned and
+floating-point values.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - char
+  - short int
+  - int
+  - long int
+  - long long
+  - float
+  - double
+  - long double
+  - unsigned int
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - sizeof() operator to find the memory size of each data type
+  - Format specifier %zu for the size_t value returned by sizeof
+  - Type modifiers: short, long, long long, unsigned
+  - Arithmetic on unsigned int using %u (sum and difference)
+  - Arithmetic on float values: multiplication and division, printed with %.2f
+  - Sizes depend on the compiler and system (for example int is usually 4
+    bytes)
+
+FUNCTIONS USED
+--------------
+  main(), printf(), sizeof()
+
+ALGORITHM / STEPS
+-----------------
+  1. Print the size of each of the eight data types using sizeof()
+  2. Declare unsigned int a = 20, b = 6 and float x = 7.5, y = 2.5
+  3. Print a + b and a - b using %u
+  4. Print x * y and x / y using %.2f
+
+SOURCE FILE
+-----------
+  Practical_6.c

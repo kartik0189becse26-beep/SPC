@@ -1,0 +1,50 @@
+==============================================================================
+PRACTICAL 2
+==============================================================================
+
+AIM
+---
+Write a simple C program that prints "Hello, C!" on the screen. Include single-line and multi-line comments, experiment with the main() function and basic syntax such as semicolons and braces, then compile and run the program.
+
+DESCRIPTION
+-----------
+This practical introduces the basic syntax rules of C: how a program is laid
+out, how statements end, and how comments are written. The program prints two
+lines of text and is then compiled and run, with small experiments on main(),
+semicolons and braces.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (return type of main)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Single-line comment using //
+  - Multi-line comment using /* ... */ (comments are ignored by the compiler)
+  - main() function as the entry point of every C program
+  - Basic syntax: every statement ends with a semicolon, blocks are enclosed
+    in { }
+  - Escape sequence \n for a new line
+  - Return value: 0 means successful execution
+  - Experiment: remove a semicolon or brace on purpose and read the compiler
+    error message
+
+FUNCTIONS USED
+--------------
+  main(), printf() (called twice)
+
+ALGORITHM / STEPS
+-----------------
+  1. Include stdio.h
+  2. Define main() and open the braces
+  3. Call printf() to print "Hello, C!" and a second line of text
+  4. Return 0 and close the braces
+  5. Compile, run and verify that both lines are displayed
+
+SOURCE FILE
+-----------
+  Practical_2.c

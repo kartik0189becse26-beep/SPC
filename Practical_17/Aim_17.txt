@@ -1,0 +1,49 @@
+==============================================================================
+PRACTICAL 17
+==============================================================================
+
+AIM
+---
+Write a program using nested for loops to print the multiplication table pattern shown below, in which each row displays the multiples of its row number, arranged neatly in aligned columns of six numbers.
+
+1  2  3  4  5  6
+2  4  6  8  10  12
+3  6  9  12  15  18
+4  8  12  16  20  24
+5  10  15  20  25  30
+6  12  18  24  30  36
+
+DESCRIPTION
+-----------
+This practical prints a 6 x 6 multiplication table pattern using nested for
+loops. Every row shows the multiples of its row number and the numbers are
+aligned in columns.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (i, j)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Nested for loops: outer loop i = 1..6 (row), inner loop j = 1..6 (column)
+  - Expression i * j gives the value at each position
+  - Field-width formatting %4d so that all numbers line up in neat columns
+  - printf("\n") after every row
+
+FUNCTIONS USED
+--------------
+  main(), printf()
+
+ALGORITHM / STEPS
+-----------------
+  1. For each row i from 1 to 6
+  2. For each column j from 1 to 6 print i * j with width 4
+  3. Print a new line after the inner loop ends
+
+SOURCE FILE
+-----------
+  Practical_17.c

@@ -1,0 +1,47 @@
+==============================================================================
+PRACTICAL 29
+==============================================================================
+
+AIM
+---
+Implement a program to store the information of five employees, using both an array of structures and an array within a structure to hold the id, name and salaries of three months, and display it.
+
+DESCRIPTION
+-----------
+This practical stores the information of five employees using an array of
+structures, where each structure also contains an array to hold the salaries
+of three months. The records are then displayed in a table.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - struct Employee (members: int id, char name[30], float salary[3])
+  - array of structures e[5]
+  - int (i, j)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Array of structures: struct Employee e[5]
+  - Array inside a structure: float salary[3] for the three monthly salaries
+  - Nested access: e[i].salary[j] (dot operator combined with array index)
+  - Outer for loop for employees, inner for loop for months
+  - Reading a one-word name with %29s
+  - Tabular output with \t and %.0f
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Define struct Employee
+  2. For each of the 5 employees read the id, name and three salaries
+  3. Print the header ID / Name / Month1 / Month2 / Month3
+  4. Print every employee's data in one row
+
+SOURCE FILE
+-----------
+  Practical_29.c

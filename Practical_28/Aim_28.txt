@@ -1,0 +1,47 @@
+==============================================================================
+PRACTICAL 28
+==============================================================================
+
+AIM
+---
+Create a program to add two complex numbers using the concept of structures in C. Store the real and imaginary parts as structure members, pass the structures to a function and display the sum.
+
+DESCRIPTION
+-----------
+This practical adds two complex numbers using structures. The real and
+imaginary parts are stored as structure members, the structures are passed to
+a function, and the sum is displayed in the form a + bi.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - struct Complex (members: float real, float imag)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Structure definition for a complex number
+  - Structure initialisation with braces: struct Complex s = { a.real +
+    b.real, a.imag + b.imag };
+  - Passing structures to a function by value and returning a structure
+  - Rule of complex addition: (a + bi) + (c + di) = (a + c) + (b + d)i
+  - Format specifier %+.1f to always print the sign (+ or -) of the imaginary
+    part
+  - Dot operator for accessing members
+
+FUNCTIONS USED
+--------------
+  main(), add(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read the real and imaginary parts of both numbers
+  2. Call add(x, y), which adds the real parts and the imaginary parts
+     separately
+  3. Print the sum as real + imaginary i
+
+SOURCE FILE
+-----------
+  Practical_28.c

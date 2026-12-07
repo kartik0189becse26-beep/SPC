@@ -1,0 +1,44 @@
+==============================================================================
+PRACTICAL 11
+==============================================================================
+
+AIM
+---
+Create a program that uses a while loop to calculate and print the sum of the first n natural numbers, where the value of n is entered by the user at run time.
+
+DESCRIPTION
+-----------
+This practical introduces the while loop, an entry-controlled loop. The
+program accepts a value n at run time and adds up the natural numbers 1 to n.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int (n, i, sum)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - while loop: the condition (i <= n) is checked before every iteration
+  - Loop control variable i initialised to 1 and incremented with i++
+  - Accumulator variable sum initialised to 0 and updated with the compound
+    assignment sum += i
+  - Run-time input with scanf()
+  - Formula check: sum = n(n+1)/2
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read n from the user
+  2. Set i = 1 and sum = 0
+  3. While i <= n: add i to sum and increase i by 1
+  4. Print the final sum
+
+SOURCE FILE
+-----------
+  Practical_11.c

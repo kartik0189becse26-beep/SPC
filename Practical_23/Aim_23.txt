@@ -1,0 +1,51 @@
+==============================================================================
+PRACTICAL 23
+==============================================================================
+
+AIM
+---
+Given an array of integers entered by the user, write a program to find and display all the duplicate elements in the array, using nested loops and a visited array so that each duplicate is printed once.
+
+DESCRIPTION
+-----------
+This practical finds the duplicate elements in an integer array. Nested loops
+compare each element with the elements after it, and a 'visited' array marks
+repeated copies so that each duplicate value is printed only once.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - int array a[100] (elements)
+  - int array visited[100] initialised to 0 (flag array)
+  - int (n, i, j, count, found)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - Array initialisation with = {0} to set every flag to zero
+  - Nested for loops: outer loop picks an element, inner loop compares it with
+    the remaining elements
+  - Flag array technique: visited[j] = 1 marks a copy that has already been
+    counted
+  - continue statement to skip elements that are already marked as visited
+  - Counter variable count to tell if an element repeats
+  - found flag to print 'None' when there are no duplicates
+  - Time complexity of this approach is O(n^2)
+
+FUNCTIONS USED
+--------------
+  main(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Read n and the array elements
+  2. For each element not yet visited, compare it with every later element
+  3. When equal, increase count and mark the later element as visited
+  4. If count > 0, print the element once
+  5. If nothing was printed, display None
+
+SOURCE FILE
+-----------
+  Practical_23.c
